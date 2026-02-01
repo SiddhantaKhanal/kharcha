@@ -1,9 +1,11 @@
 import random
 from datetime import datetime, timedelta
-from django.core.management.base import BaseCommand
+
 from django.contrib.auth.models import User
-from expenses.models import Expense, Category
-from accounts.models import Account
+from django.core.management.base import BaseCommand
+
+from apps.accounts.models import Account
+from apps.expenses.models import Category, Expense
 
 
 class Command(BaseCommand):

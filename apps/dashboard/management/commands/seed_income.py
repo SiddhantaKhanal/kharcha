@@ -1,12 +1,14 @@
 import random
 from datetime import timedelta
 from decimal import Decimal
+
+from django.contrib.auth.models import User
 from django.core.management.base import BaseCommand
 from django.utils import timezone
-from django.contrib.auth.models import User
-from income.models import Income
-from dashboard.models import Category
-from accounts.models import Account
+
+from apps.accounts.models import Account
+from apps.dashboard.models import Category
+from apps.income.models import Income
 
 
 class Command(BaseCommand):
